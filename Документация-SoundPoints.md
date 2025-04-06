@@ -51,12 +51,18 @@ messages:
     - "&fВсплытие: &7{updraft}{updraft_extra}"
     - "&fСкорость всплытия: &7{speed}"
     - "&fИИ: &7{ai}"
+
   enabled: "вкл"
   disabled: "выкл"
   random_extra: " (§7мин. время: {min_time} сек§f)"
   updraft_extra: " (§7скорость: {speed}§f)"
   coords_label: "Координаты: "
   teleported: "&aВы телепортированы к точке &e{key}&a!"
+  forceactivate_usage: "&cИспользование: /forceactivate <номер_точки>"
+  forceactivate_success: "&aТочка {key} принудительно активирована и сработает в ближайший тик!"
+  use_pointslist: "&cИспользуйте /pointslist для просмотра доступных точек"
+  delpoint_usage: "&cИспользование: /delpoint <номер_точки>"
+  delpoint_success: "&aТочка {key} успешно удалена!"
 
 type_sounds:
   scream:
@@ -106,6 +112,8 @@ points:
 | `/pointslist <id>`    | Показывает информацию о точке       | `soundpoints.admin`   |
 | `/pointslist teleport <id>` | Телепортирует к точке         | `soundpoints.admin`   |
 | `/reloadsoundpoints`  | Перезагружает конфигурацию плагина  | `soundpoints.admin`   |
+| `/forceactivate <id>`  | Принудительно активирует указанную звуковую точку  | `soundpoints.admin`   |
+| `/delpoint <id>`  | Удаляет указанную звуковую точку  | `soundpoints.admin`   |
 
 ### Примеры использования
 - Создать новую точку:  
@@ -127,6 +135,14 @@ points:
 - Перезагрузить конфигурацию:  
   ```
   /reloadsoundpoints
+  ```
+- Принудительно активировать точку `01`:  
+  ```
+  /forceactivate 01
+  ```
+- Удалить точку `01`:  
+  ```
+  /delpoint 01
   ```
 
 ## Права доступа
